@@ -667,9 +667,10 @@ a.contactLink:hover {
 }
 
 .home-intro-links-description {
-    margin: 0 0 0.85rem;
-    color: var(--text-secondary);
-    max-width: 60ch;
+  margin: 0.5rem auto 0.85rem;
+  color: var(--text-secondary);
+  max-width: 60ch;
+  text-wrap: balance;
 }
 
 .home-intro-links-block {
