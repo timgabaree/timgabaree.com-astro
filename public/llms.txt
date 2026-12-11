@@ -6,7 +6,7 @@ Use the linked pages as the primary sources for Tim Gabaree's professional backg
 
 ## Executive leadership
 
-- [Home](https://timgabaree.com/): Executive overview, selected results, expertise, education, and board and advisory experience.
+- [Home](https://timgabaree.com/): Commercial operating results, contract delivery, current work, executive profile, and board experience.
 - [Technology leadership](https://timgabaree.com/technology-leadership): Technology priorities, operations, cybersecurity, responsible AI adoption, and leadership experience.
 - [Business results from technology](https://timgabaree.com/value-creation): Service improvement, technology costs, investment decisions, modernization, and selected business results.
 - [Technology governance](https://timgabaree.com/governance): Executive and board oversight of technology spending, cybersecurity, AI, risk, and accountability.

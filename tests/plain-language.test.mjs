@@ -10,7 +10,8 @@ test('homepage leads with practical leadership and preserves financial qualifier
   assert.ok(home.includes('When an approach works, I help teams repeat it so the business can serve the next customer with the same confidence.'));
   assert.match(home, /Identified \$25 million in projected three-year savings/);
   assert.match(home, /Identified \$1\.5 million in duplicate vendor spend/);
-  assert.match(home, /Résumé &amp; Executive Documents/);
+  assert.match(home, /Read the profile/);
+  assert.match(home, /href="\/contact#contact-resources-title"/);
   assert.match(home, /Let’s Talk/);
 });
 
