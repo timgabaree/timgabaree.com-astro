@@ -814,7 +814,7 @@ a.contactLink:hover {
   color: var(--white);
   overflow: hidden;
   opacity: 0;
-  animation: home-results-fade 30s infinite;
+  animation: home-results-fade 20s infinite;
 }
 
 .home-results-slide-image {
@@ -841,24 +841,19 @@ a.contactLink:hover {
 }
 
 .home-results-slide-1 {
-  animation-delay: 0s;
+  animation-delay: -1s;
 }
 
 .home-results-slide-2 {
-  animation-delay: 5s;
+  animation-delay: 4s;
 }
 
 .home-results-slide-3 {
-  animation-delay: 10s;
+  animation-delay: 9s;
 }
 
 .home-results-slide-4 {
-  animation-delay: 15s;
-}
-
-.home-results-slide-5 {
-  animation: home-results-fade-final 30s infinite;
-  animation-delay: 20s;
+  animation-delay: 14s;
 }
 
 .home-results-kicker {
@@ -958,46 +953,12 @@ a.contactLink:hover {
 }
 
 @keyframes home-results-fade {
-  0% {
+  0%, 30%, 100% {
     opacity: 0;
   }
 
-  4% {
+  5%, 25% {
     opacity: 1;
-  }
-
-  15% {
-    opacity: 1;
-  }
-
-  18% {
-    opacity: 0;
-  }
-
-  100% {
-    opacity: 0;
-  }
-}
-
-@keyframes home-results-fade-final {
-  0% {
-    opacity: 0;
-  }
-
-  4% {
-    opacity: 1;
-  }
-
-  32% {
-    opacity: 1;
-  }
-
-  36% {
-    opacity: 0;
-  }
-
-  100% {
-    opacity: 0;
   }
 }
 
@@ -1595,6 +1556,16 @@ a.contactLink:hover {
 .technology-leadership-content {
   max-width: 860px;
   margin: 0 auto;
+}
+
+.technology-leadership-testimonial {
+  margin: 24px 0 0;
+  padding-inline-start: 20px;
+  border-inline-start: 3px solid var(--primary-color);
+}
+
+.technology-leadership-testimonial blockquote {
+  margin: 0;
 }
 
 .technology-leadership-eyebrow {
