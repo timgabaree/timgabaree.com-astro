@@ -26,7 +26,7 @@ test('leadership pages retain qualified results and their existing canonical URL
   assert.match(value, /\$25 million in projected three-year savings/);
   assert.match(value, /contributed \$5 million in annual savings/);
   const leadership = await source('technology-leadership');
-  assert.match(leadership, /delivered the \$80 million federal program and improved margins/);
+  assert.match(leadership, /delivered the \$80 million secure facility program with improved margins/);
   assert.match(leadership, /handed responsibility for completing it to my successor/);
 });
 
