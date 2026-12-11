@@ -8,7 +8,7 @@ test('homepage leads with practical leadership and preserves financial qualifier
   const home = await source('index');
   assert.ok(home.includes('I bring go-to-market (GTM) strategy and execution together.'));
   assert.ok(home.includes('When an approach works, I help teams repeat it so the business can serve the next customer with the same confidence.'));
-  assert.match(home, /Identified \$25 million in projected savings/);
+  assert.match(home, /Identified \$25 million in projected three-year savings/);
   assert.match(home, /Identified \$1\.5 million in duplicate vendor spend/);
   assert.match(home, /Résumé &amp; Executive Documents/);
   assert.match(home, /Let’s Talk/);
