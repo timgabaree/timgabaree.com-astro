@@ -11,10 +11,10 @@
     "imageHeight": 1200
   },
   "home": {
-    "ogTitle": "Tim Gabaree | CIO & Technology Executive",
-    "ogDescription": "Tim Gabaree brings people, technology, and business priorities together to improve operations, recover troubled programs, and make better technology decisions.",
+    "ogTitle": "Tim Gabaree | CIO | Technology & Operations Executive",
+    "ogDescription": "Tim Gabaree is a CIO and executive leader in technology and operations, focused on GTM execution, program recovery, and better business decisions.",
     "twitterCard": "summary",
-    "twitterDescription": "Tim Gabaree brings people, technology, and business priorities together to improve operations, recover troubled programs, and make better technology decisions.",
+    "twitterDescription": "Tim Gabaree is a CIO and executive leader in technology and operations, focused on GTM execution, program recovery, and better business decisions.",
     "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
     "bodyClass": "",
     "preloadImage": "/media/background-pic-architecture-1920x942.webp",
@@ -55,7 +55,7 @@
     "imageHeight": 1200
   },
   "about": {
-    "ogTitle": "About Tim Gabaree | CIO & Technology Executive",
+    "ogTitle": "About Tim Gabaree | CIO | Technology & Operations Executive",
     "ogDescription": "Meet Tim Gabaree: CIO, technology executive, board director, Army veteran, husband, father, and lifelong learner.",
     "twitterCard": "summary_large_image",
     "twitterDescription": "Meet Tim Gabaree: CIO, technology executive, board director, Army veteran, husband, father, and lifelong learner.",
@@ -66,7 +66,7 @@
     "imageHeight": 600
   },
   "contact": {
-    "ogTitle": "Connect with Tim Gabaree | CIO & Technology Executive",
+    "ogTitle": "Connect with Tim Gabaree | CIO | Technology & Operations Executive",
     "ogDescription": "Contact Tim Gabaree about technology leadership, board service, cybersecurity, AI, or improving operations. View his résumé or schedule a conversation.",
     "twitterCard": "summary",
     "twitterDescription": "Contact Tim Gabaree about technology leadership, board service, cybersecurity, AI, or improving operations. View his résumé or schedule a conversation.",
