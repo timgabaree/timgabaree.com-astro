@@ -18,12 +18,15 @@ test('leadership pages retain qualified results and their existing canonical URL
   for (const name of ['technology-leadership', 'value-creation', 'governance']) {
     const page = await source(name);
     assert.ok(page.includes(`canonicalPath="/${name}"`));
-    assert.match(page, /\$25M in projected\s+three-year savings/);
   }
   const value = await source('value-creation');
   assert.match(value, /Business Results from Technology/);
-  assert.match(value, /Identified \$1\.5M in duplicate vendor spend/);
-  assert.match(value, /When Modernization Is Worth the Cost/);
+  assert.match(value, /identified \$1\.5 million in duplicate vendor spend/);
+  assert.match(value, /\$25 million in projected three-year savings/);
+  assert.match(value, /contributed \$5 million in annual savings/);
+  const leadership = await source('technology-leadership');
+  assert.match(leadership, /delivered the \$80 million federal program and improved margins/);
+  assert.match(leadership, /handed responsibility for completing it to my successor/);
 });
 
 test('search descriptions and structured page descriptions agree', async () => {
