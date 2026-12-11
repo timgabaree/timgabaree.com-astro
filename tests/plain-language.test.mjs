@@ -6,7 +6,8 @@ const source = name => readFile(new URL(`../src/pages/${name}.astro`, import.met
 
 test('homepage leads with practical leadership and preserves financial qualifiers', async () => {
   const home = await source('index');
-  assert.ok(home.includes('I lead IT teams, improve the services people rely on, and help executives decide where to invest in technology. When a critical program gets off track, I work with the people responsible to get it delivering again.'));
+  assert.ok(home.includes('I bring go-to-market (GTM) strategy and execution together.'));
+  assert.ok(home.includes('When an approach works, I help teams repeat it so the business can serve the next customer with the same confidence.'));
   assert.match(home, /Identified \$25 million in projected savings/);
   assert.match(home, /Identified \$1\.5 million in duplicate vendor spend/);
   assert.match(home, /Résumé &amp; Executive Documents/);
