@@ -7,7 +7,7 @@
   <!-- Home -->
   <url>
     <loc>https://timgabaree.com/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-23</lastmod>
 
     <image:image>
       <image:loc>https://timgabaree.com/media/profile-pic-tim-gabaree-900x1200.webp</image:loc>
@@ -121,7 +121,7 @@
   <!-- Contact -->
   <url>
     <loc>https://timgabaree.com/contact</loc>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-23</lastmod>
 
     <image:image>
       <image:loc>https://timgabaree.com/media/profile-pic-tim-gabaree-900x1200.webp</image:loc>
@@ -149,44 +149,54 @@
   <!-- Human-readable sitemap -->
   <url>
     <loc>https://timgabaree.com/sitemap</loc>
-    <lastmod>2026-10-27</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
 
-  <url><loc>https://timgabaree.com/executive-engagements</loc></url>
+  <url><loc>https://timgabaree.com/executive-engagements</loc>
+    <lastmod>2026-12-23</lastmod></url>
   <url>
     <loc>https://timgabaree.com/executive-engagements/cio</loc>
+    <lastmod>2026-12-23</lastmod>
     <image:image><image:loc>https://timgabaree.com/media/engagements/cio-1200x720.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://timgabaree.com/executive-engagements/coo</loc>
+    <lastmod>2026-12-23</lastmod>
     <image:image><image:loc>https://timgabaree.com/media/engagements/coo-1200x720.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://timgabaree.com/executive-engagements/cto</loc>
+    <lastmod>2026-12-23</lastmod>
     <image:image><image:loc>https://timgabaree.com/media/engagements/cto-1200x720.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://timgabaree.com/executive-engagements/interim</loc>
+    <lastmod>2026-12-23</lastmod>
     <image:image><image:loc>https://timgabaree.com/media/engagements/interim-1200x720.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://timgabaree.com/executive-engagements/fractional</loc>
+    <lastmod>2026-12-23</lastmod>
     <image:image><image:loc>https://timgabaree.com/media/engagements/fractional-1200x720.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://timgabaree.com/executive-engagements/business-transformation</loc>
+    <lastmod>2026-12-23</lastmod>
     <image:image><image:loc>https://timgabaree.com/media/engagements/business-transformation-1200x720.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://timgabaree.com/executive-engagements/program-recovery</loc>
+    <lastmod>2026-12-23</lastmod>
     <image:image><image:loc>https://timgabaree.com/media/engagements/program-recovery-1200x720.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://timgabaree.com/executive-engagements/portfolio-operations</loc>
+    <lastmod>2026-12-23</lastmod>
     <image:image><image:loc>https://timgabaree.com/media/engagements/portfolio-operations-1200x720.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://timgabaree.com/executive-engagements/board-advisory</loc>
+    <lastmod>2026-12-23</lastmod>
     <image:image><image:loc>https://timgabaree.com/media/engagements/board-advisory-1200x720.webp</image:loc></image:image>
   </url>
 </urlset>

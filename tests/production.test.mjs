@@ -98,3 +98,11 @@ test('production email uses the fixed recipient and has no staging subject prefi
   assert.equal(await sendMail({ name: 'Test', email: 'synthetic@example.invalid', topic: 'other',
     message: 'Synthetic only', csrf_token: 'a'.repeat(64) }, environment()), true);
 });
+
+test('Legacy hello links lead to contact and preserve the query', async () => {
+  for (const path of ['/hello','/hello.html','/hello/']) {
+    const response = await worker.fetch(new Request('https://timgabaree.com'+path+'?from=card'),environment());
+    assert.equal(response.status,301);
+    assert.equal(response.headers.get('Location'),'/contact?from=card');
+  }
+});

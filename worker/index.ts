@@ -97,6 +97,9 @@ async function route(request: Request, env: Env): Promise<Response> {
   if (!['GET', 'HEAD'].includes(request.method)) {
     return new Response('Method not allowed', { status: 405, headers: { Allow: 'GET, HEAD' } });
   }
+  if (/^\/hello(?:\.html|\/)?$/i.test(path)) {
+    return new Response(null, { status: 301, headers: { Location: '/contact' + url.search } });
+  }
   const page = legacyPage.exec(path) ?? trailingPage.exec(path);
   if (page || /^\/index\.(php|html)$/i.test(path)) {
     return new Response(null, { status: 301, headers: { Location: `${page ? `/${page[1].toLowerCase()}` : '/'}${url.search}` } });
