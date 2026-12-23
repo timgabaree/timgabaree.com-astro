@@ -3470,3 +3470,12 @@ button.contact-action {
   .analytics-choices { right: 12px; bottom: 12px; width: calc(100% - 24px); }
   .scheduling-dialog { padding: 12px; }
 }
+
+/* Executive engagements */
+.home-engagement-link {display:block;margin-top:1rem;color:var(--brand-blue);font-weight:700;text-underline-offset:4px}
+#contact-inquiry {scroll-margin-top:65px}
+#contact-conversation-title {overflow-wrap:anywhere}
+@media(min-width:992px) {
+  .navbar-nav {gap:clamp(15px,2vw,32px)}
+  .navbar-nav .nav-link {white-space:nowrap}
+}

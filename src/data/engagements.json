@@ -1,0 +1,350 @@
+[
+  {
+    "slug": "cio",
+    "title": "Chief Information Officer",
+    "label": "CIO",
+    "group": "Permanent executive roles",
+    "summary": "Simplify how teams use technology and build secure, reliable systems that support growth.",
+    "intro": "The order system keeps failing during busy periods, and the vendor wants a five-year renewal. The CEO needs a recommendation before the contract expires. The warehouse needs a way to ship tomorrow’s orders.",
+    "evidence": "I’ve directed a $170 million government technology portfolio and led service delivery across more than 100 locations supporting over 5,000 people.",
+    "source": "/technology-leadership",
+    "question": "Which business services would the next CIO be responsible for, and where is the organization most exposed?",
+    "milestones": [
+      {
+        "when": "By day 30",
+        "title": "Find out which failures cost us orders",
+        "detail": "I follow a delayed order from the order desk to the warehouse with the people who handled it. We match outage reports to missed shipments and overtime. Now we can put a cost on the problem and see which failure deserves attention first."
+      },
+      {
+        "when": "By day 60",
+        "title": "Test the vendor’s case",
+        "detail": "The vendor says an upgrade will solve the problem. I review the terms and join a recovery test. The service manager and I compare repair, upgrade and replacement costs. The manager presents the options to the CEO. I explain my recommendation and what would change my mind."
+      },
+      {
+        "when": "By day 90",
+        "title": "Prepare a second team to lead the change",
+        "detail": "At the first site, the shift lead and I reconcile orders against shipments. At the next trial, the service manager’s deputy runs the recovery drill. We compare recovery time and missing transactions, then revise the procedure before I authorize a wider rollout."
+      },
+      {
+        "when": "After one year",
+        "title": "Check reliability and leadership depth",
+        "detail": "We look for fewer late shipments and less overtime, and finance checks actual costs against the investment case. Each quarter, service owners take turns leading recovery exercises. I review the results with them and give emerging leaders responsibility for closing the gaps."
+      },
+      {
+        "when": "Three to five years",
+        "title": "Build a team that can lead the next expansion",
+        "detail": "A new location can open faster because IT and operations know how to bring it online safely. As part of succession planning, I ask who can run each critical service and who can make investment decisions in my place. We test readiness by giving those leaders responsibility for an expansion and reviewing the outcome."
+      }
+    ],
+    "lead": "I build the teams and technology that help a business grow. When it takes weeks to bring a new customer on board, I sit down with the people doing the work. We eliminate duplicate steps and connect the systems they use. Then we measure whether we can bring on the next hundred customers faster while protecting their data and keeping critical services running.",
+    "leadershipTitle": "An example of CIO Leadership",
+    "leadership": "When two departments are competing for funding, I ask the people doing the work what customers would gain and what we risk by waiting. I explain to the CEO which investment I recommend first and why. After launch, I go back to the people using the system to see what we got right and what we missed.",
+    "people": "When I mentor an IT leader, we work through a recommendation together. Then we take it to the people who depend on the service. I want to hear which assumptions they question and how that changes our thinking."
+  },
+  {
+    "slug": "coo",
+    "title": "Chief Operating Officer",
+    "label": "COO",
+    "group": "Permanent executive roles",
+    "summary": "Streamline operations and develop the people and processes that sustain profitable growth.",
+    "intro": "Sales are growing, yet margins are slipping and customers are waiting longer to get started. I’m responsible for finding out where we’re losing money and changing how we price, staff and deliver the work.",
+    "evidence": "At Apogee, I raised engineering billable utilization from 60% to 93%, generating $2 million in additional revenue.",
+    "source": "/value-creation",
+    "question": "Where are growth, service quality and profitability pulling in different directions?",
+    "milestones": [
+      {
+        "when": "By day 30",
+        "title": "Account for the missing margin",
+        "detail": "I sit down with the salesperson, project manager and billing lead on a recent contract. Together we compare the bid with timesheets, invoices and requests the customer added. By the end of that review, we can explain the gap in dollars."
+      },
+      {
+        "when": "By day 60",
+        "title": "Price the next bid against actual capacity",
+        "detail": "The project manager and I price two ways to meet the deadline. We compare overtime costs and the effect on other customers. I explain our recommendation to the CEO. In the negotiation, the manager walks the customer through the staffing options and I take responsibility for the terms we offer."
+      },
+      {
+        "when": "By day 90",
+        "title": "Give the delivery lead the next bid",
+        "detail": "The delivery lead and I compare the first invoices with the bid. Did we start on time? Did we get paid for the extra work? The lead runs the next bid review. Afterward, we talk through what each of us missed and what we’ll check earlier next time."
+      },
+      {
+        "when": "After one year",
+        "title": "Make profitable delivery repeatable",
+        "detail": "Each month, managers compare quoted and earned margins across contracts, along with late starts, escalations and overtime. When one team closes a gap, another tries the change. We only make it standard practice when the improvement holds without people working longer hours."
+      },
+      {
+        "when": "Three to five years",
+        "title": "Develop leaders who can run a larger business",
+        "detail": "Before we enter a new market, I want to know who can lead the expansion and who can take over that person’s current responsibilities. We give potential successors a budget, a customer relationship and a team to develop. Their results tell us where they’re ready and where they still need support."
+      }
+    ],
+    "lead": "I help organizations streamline operations and build the capacity to grow profitably. I work alongside sales, finance and delivery teams to remove delays, simplify handoffs and make better use of people’s time. When we find a better way to serve customers, I help managers teach it to others and keep improving it as the business grows.",
+    "leadershipTitle": "An example of COO Leadership",
+    "leadership": "Before we sign a major contract, I walk through the first month of delivery with the managers who will staff it. If the only way to meet the start date is to pull people off another customer’s work, I put that risk on the table and recommend how we could phase the launch.",
+    "people": "I coach managers through real bids and difficult customer conversations. We prepare together, take turns leading the discussion and compare what we expected with what the team delivered and earned. I ask what I could have done differently, too."
+  },
+  {
+    "slug": "cto",
+    "title": "Chief Technology Officer",
+    "label": "CTO",
+    "group": "Permanent executive roles",
+    "summary": "Improve the product to retain customers, win new business and reach new markets.",
+    "intro": "A major customer wants a feature that could open a new market. Before we promise a date, I need to decide whether we should build it, buy it or price it as custom work.",
+    "evidence": "At L3, I led work for CENTCOM J2 to define a cybersecurity project valued at more than $100 million. I developed the cost estimate, negotiated terms and led delivery after signature.",
+    "source": "/technology-leadership",
+    "question": "What customer opportunity or engineering decision is driving the CTO search?",
+    "milestones": [
+      {
+        "when": "By day 30",
+        "title": "Separate market demand from a single request",
+        "detail": "I join sales on customer calls and walk through the proposed workflow with engineering and support. We separate the capabilities other customers will pay for from the exceptions that belong in one contract."
+      },
+      {
+        "when": "By day 60",
+        "title": "Test the hardest assumption",
+        "detail": "An engineer leads the design review. We work through the most difficult integration together and compare what it would cost to build, secure and support each option. I ask the team to challenge my preferred approach before we commit to it."
+      },
+      {
+        "when": "By day 90",
+        "title": "Put a new technical lead in charge of the trial",
+        "detail": "The technical lead runs the customer demonstration. A second engineer takes the team through recovery from a failed deployment. I decide whether to release based on customer acceptance, recovery time and support effort. Afterward, we discuss what each lead would change next time."
+      },
+      {
+        "when": "After one year",
+        "title": "See whether the second customer costs less to serve",
+        "detail": "We compare adoption, deployment hours and support costs across customers. I ask the engineers closest to the work to propose changes to the design or price. They mentor the next implementation team, and we check whether that team can deliver with less help."
+      },
+      {
+        "when": "Three to five years",
+        "title": "Develop the next generation of technical leaders",
+        "detail": "The company can enter a new market without maintaining a separate product for every customer. Senior engineers lead investment reviews, and their successors can explain, operate and change the systems they inherit. I track whether that frees people to build new capabilities."
+      }
+    ],
+    "lead": "I work with customers, sales and engineering to decide how to improve the product and grow the business. We test ideas with customers, simplify each rollout and track what happens after launch. Are more customers renewing? Are we winning business we used to lose? Those answers guide where I recommend we invest next.",
+    "leadershipTitle": "An example of CTO Leadership",
+    "leadership": "A feature that matters to our largest customer may have little value to the next ten. I work through the design with engineering and ask sales what we’ve heard from other buyers. If the evidence points to a custom project, I explain why I recommend pricing it separately and what would change my mind.",
+    "people": "I work alongside engineers on difficult design choices and give them opportunities to explain the trade-offs directly to customers. Some want to lead teams. Others want to grow as technical specialists. Both should have a voice in what we build next."
+  },
+  {
+    "slug": "interim",
+    "title": "Interim Executive Leadership",
+    "label": "Interim",
+    "group": "Interim and fractional leadership",
+    "summary": "Keep commitments during a transition and give the next leader a team that can make decisions and deliver.",
+    "intro": "A department head leaves just as a major contract comes up for renewal. The customer wants a multiyear commitment, and the incoming leader may need room to change how we staff the work.",
+    "evidence": "At EOIR, I helped shape the transition to zero trust, brought stakeholders together and led the work into delivery. My successor took responsibility for completing it.",
+    "source": "/technology-leadership",
+    "question": "When does the transition begin, and which decisions need an executive before the permanent hire starts?",
+    "milestones": [
+      {
+        "when": "By day 30",
+        "title": "Give people a decision maker",
+        "detail": "The CEO and I clarify what I can approve during the search. I meet the customer and review outstanding commitments with the staff handling escalations. Each commitment has an owner, and the customer knows whom to call from day one."
+      },
+      {
+        "when": "By day 60",
+        "title": "Resolve the renewal risk",
+        "detail": "The account lead and I compare the renewal terms with the staffing plan. If we can’t stand behind a multiyear commitment, I explain the risk to the CEO. The account lead and I take a shorter proposal to the customer and work through the implications together."
+      },
+      {
+        "when": "By day 90",
+        "title": "Let managers lead the customer review",
+        "detail": "I help the account lead prepare for the toughest questions, then the lead chairs the meeting. Afterward, we review which decisions still came back to me. We clarify authority and give a second manager responsibility for the next review."
+      },
+      {
+        "when": "At handoff",
+        "title": "Give the successor a team ready to lead",
+        "detail": "I introduce the incoming executive to the customer and explain the decisions behind the renewal. Managers present their own priorities and development plans. I brief the new leader on who has demonstrated readiness for more responsibility and where the team still depends on one person."
+      }
+    ],
+    "lead": "When a leader leaves, I work with managers to resolve urgent customer issues and find out which decisions have stalled. We remove unnecessary approvals, clarify who can act and prepare someone to cover each critical responsibility. The next executive can build on a team that already knows how to keep the business moving.",
+    "leadershipTitle": "An example of Interim Executive Leadership",
+    "leadership": "I ask employees and customers which decisions have stalled and what another week of delay would cost. If a short-term fix would tie the next leader to an expensive commitment, I raise that concern with the CEO and offer another option.",
+    "people": "Managers can often tell me which responsibilities rested with just one person. We work through those decisions together and give others a chance to lead. What we learn helps the CEO assess internal candidates and plan for future transitions."
+  },
+  {
+    "slug": "fractional",
+    "title": "Fractional Executive Leadership",
+    "label": "Fractional",
+    "group": "Interim and fractional leadership",
+    "summary": "Simplify routine approvals and build the management experience a growing business needs.",
+    "intro": "A growing company routes every purchase through the CEO. Routine renewals wait alongside decisions that could commit the company to years of spending.",
+    "evidence": "I identified $1.5 million in duplicate vendor spend across portfolio businesses, giving management specific contracts to review before deciding what to consolidate.",
+    "source": "/value-creation",
+    "question": "Which decisions need recurring executive attention, and who leads day-to-day operations?",
+    "milestones": [
+      {
+        "when": "By day 30",
+        "title": "Find where decisions stall",
+        "detail": "We review a month of purchase requests with the people who submitted them. I trace the longest delays and recommend spending limits and exceptions to the CEO based on the financial exposure of each decision."
+      },
+      {
+        "when": "By day 60",
+        "title": "Coach a manager through a negotiation",
+        "detail": "The manager and I compare the invoice with actual usage. We rehearse how to challenge unused charges and when to walk away. The manager leads the vendor call, and I step in if a commitment exceeds their authority."
+      },
+      {
+        "when": "By day 90",
+        "title": "Check whether the team can repeat the decision",
+        "detail": "The manager coaches a colleague through the next renewal. We compare approval time, cost and exceptions with the first month. I take any gaps in spending authority or financial oversight back to the CEO."
+      },
+      {
+        "when": "At the six-month review",
+        "title": "Reassess the need for executive support",
+        "detail": "We look at the decisions managers now handle, the risks they escalate and who covers for them. If the team is ready, I recommend reducing my hours. If daily executive leadership is necessary, I help the CEO assess internal candidates and define the experience a new hire would need."
+      }
+    ],
+    "lead": "I help the CEO and managers identify decisions that keep coming back to the same person. We work through a real hiring decision or vendor renewal, clarify when executive approval matters and simplify the rest. I coach managers as they take on more responsibility and prepare others to do the same.",
+    "leadershipTitle": "An example of Fractional Executive Leadership",
+    "leadership": "A vendor may offer a discount in exchange for a longer commitment. Before recommending it, I work through actual usage and exit costs with the manager who runs the service. If the terms leave the company exposed, I explain why and join the manager in negotiating a better option.",
+    "people": "I ask managers to talk me through the decision they face and the options they’ve considered. We compare our reasoning, then come back to the outcome at our next review. That helps us see when someone is ready for more authority and where I can offer support."
+  },
+  {
+    "slug": "business-transformation",
+    "title": "Business Transformation",
+    "label": "Transformation",
+    "group": "Transformation, investment and advisory work",
+    "summary": "Simplify work across departments and give teams the skills and authority to keep improving it.",
+    "intro": "Customers sign a contract and wait weeks for service. A new platform is on the table. Before I recommend spending the money, I want to see where we lose time between the sale and the first day the customer can use what they bought.",
+    "evidence": "At Longevity, I helped develop a modernization plan covering 436 applications. The analysis supported $25 million in projected savings over three years.",
+    "source": "/value-creation",
+    "question": "What change has leadership committed to, and what result would justify the investment?",
+    "milestones": [
+      {
+        "when": "By day 30",
+        "title": "Follow a customer through onboarding",
+        "detail": "I follow a new account through sales, implementation and billing with the people doing the work. We time each handoff, count how often we ask the customer for the same information and calculate the cost of getting started."
+      },
+      {
+        "when": "By day 60",
+        "title": "Give the team room to test a change",
+        "detail": "I work with the employees who enter the same information twice. They design one intake process and lead a trial on live accounts. I help them get the authority to resolve exceptions and check billing accuracy and security with the people responsible for those controls."
+      },
+      {
+        "when": "By day 90",
+        "title": "Find out whether the change travels",
+        "detail": "The first team coaches a second team through the change. We compare start times, errors and cost per account. If we’ve moved the delay to billing, we fix that before expanding. I bring the CEO the results and a recommendation on whether the platform is still worth buying."
+      },
+      {
+        "when": "After one year",
+        "title": "Make improvement part of the job",
+        "detail": "Managers review customer delays each month and choose the next problem to tackle. I check that each process has someone ready to take it over. Finance verifies the cost per account and separates cash savings from time the team can use to serve more customers."
+      }
+    ],
+    "lead": "I start with a problem customers and employees run into repeatedly. We follow the work across departments, remove unnecessary steps and check whether customers see a difference. I make sure managers have the time and authority to test further improvements and share what works as demand grows.",
+    "leadershipTitle": "An example of Leading a Business Transformation",
+    "leadership": "Sales may earn credit when a customer signs, while operations measures how quickly it can start work once the paperwork is complete. Neither measure captures how long the customer waits between those dates. I bring both teams together to review that gap and recommend that we track the time from signature to first use.",
+    "people": "I pair people who know the process well with colleagues who will try it at another location. They often spot problems I haven’t considered. I help them test their ideas and take responsibility for resolving questions of policy or funding."
+  },
+  {
+    "slug": "program-recovery",
+    "title": "Turnaround & Program Recovery",
+    "label": "Recovery",
+    "group": "Transformation, investment and advisory work",
+    "summary": "Restore delivery and customer trust, then help other teams spot and resolve problems sooner.",
+    "intro": "Three delivery dates have slipped. Before asking the customer to trust another date, we need to deliver something they can inspect and accept.",
+    "evidence": "I stabilized a $115 million at-risk federal program by getting leadership and delivery teams working toward the same priorities and restoring program performance.",
+    "source": "/#operating-results",
+    "question": "What has the customer been promised, and when is the next decision due?",
+    "milestones": [
+      {
+        "when": "By day 30",
+        "title": "Find out what the customer can accept",
+        "detail": "I walk through the contract with the customer and inspect the work with the delivery team. We compare what the team calls complete with what the customer has accepted. I take responsibility for resolving the first issue blocking acceptance."
+      },
+      {
+        "when": "By day 60",
+        "title": "Prepare the team to face the customer",
+        "detail": "I resolve the staffing issue or negotiate a change in scope. The program manager and I rehearse the customer demonstration, including how we’ll handle a failed test. The manager leads it, and we review what the customer accepted and what needs correction."
+      },
+      {
+        "when": "By day 90",
+        "title": "Rebuild the forecast and test it",
+        "detail": "We use actual delivery times and acceptance results to estimate the remaining cost and schedule. I ask the program leads to test my assumptions before I make a recommendation to the sponsor. A deputy runs the next forecast review so we can see where the plan still depends on one person."
+      },
+      {
+        "when": "Before leaving recovery",
+        "title": "Make sure delivery holds under pressure",
+        "detail": "We look for consecutive milestones the customer accepts on time and forecasts that hold up against actual spending. The program manager and deputy can each lead a difficult customer review. I take the early warning signs we missed to other program leads so they can check their own work."
+      }
+    ],
+    "lead": "I work alongside the team to get a troubled program back on course and give the customer an honest account of what we can deliver. We simplify how people report risks and get decisions made. I help other program leads use what we learned to improve estimates, staffing and delivery across the business.",
+    "leadershipTitle": "An example of Leading a Program Turnaround",
+    "leadership": "Sometimes the team has completed a great deal of work and the customer still can’t use it. I ask the customer to show us what’s missing. We check the work against the contract, and I recommend what to deliver first, what it will cost and which commitments we need to revisit.",
+    "people": "When a program lead brings me bad news, I ask what changed, who is affected and what decision they need from me. We also look at whether something I did made it harder to raise the issue sooner. How I respond today affects how soon I hear about the next problem."
+  },
+  {
+    "slug": "portfolio-operations",
+    "title": "Private Equity & Portfolio Operations",
+    "label": "Portfolio operations",
+    "group": "Transformation, investment and advisory work",
+    "summary": "Improve how portfolio companies operate and help their leaders sustain profitable growth.",
+    "intro": "The investment case assumes two companies can save money by consolidating vendors. We need to establish how much cash the change could save, when we’d see it and what customers might lose in the process.",
+    "evidence": "Across portfolio businesses, I identified $1.5 million in duplicate vendor spend. Management could then compare the contracts and decide where consolidation made sense.",
+    "source": "/value-creation",
+    "question": "Are you evaluating an investment, integrating a business or working on performance at an existing portfolio company?",
+    "milestones": [
+      {
+        "when": "By day 30",
+        "title": "Reconcile the savings estimate",
+        "detail": "I sit down with both operating teams and compare invoices, usage and contract terms. We identify overlapping services, minimum commitments and exit fees. I flag any savings the investment team is counting on that the contracts don’t support."
+      },
+      {
+        "when": "By day 60",
+        "title": "Choose the first consolidation",
+        "detail": "The operating lead and I check exit costs and service risks with frontline managers before we negotiate with the vendor. We present the options to the CFO together. I explain which contract I recommend changing first and where we still have doubts."
+      },
+      {
+        "when": "By day 90",
+        "title": "Put the forecast to the test",
+        "detail": "The account owner and I compare the first new invoice with the old one and check service levels. The owner walks a second manager through the calculation, including fees. We keep later opportunities in the forecast until the bills change."
+      },
+      {
+        "when": "One year after close",
+        "title": "Verify the return and develop the next leader",
+        "detail": "Finance and operations reconcile projected savings with cash flow. I explain any shortfall to the investment team. The manager who led the change coaches a peer at another business, while a deputy takes over the original account. We check both businesses for savings and service quality."
+      }
+    ],
+    "lead": "I work with investors and operating teams to find where complexity is costing the business time, cash or customers. We test a simpler way to operate and measure its effect on service and margins. I help leaders decide what they can repeat across the portfolio and what needs to stay local.",
+    "leadershipTitle": "An example of Portfolio Operations Leadership",
+    "leadership": "If a savings target depends on reducing staff, I ask the account team how that would affect renewals. We compare the projected savings with the revenue at risk. I bring the investment team a recommendation and work with management to check what happens to cash flow and customer retention.",
+    "people": "When I review a forecast with an operating leader, I ask where my assumptions may be wrong. We work through the differences together. That gives both of us a better basis for deciding which improvements might transfer to another business and which depend on local conditions."
+  },
+  {
+    "slug": "board-advisory",
+    "title": "Board & Executive Advisory",
+    "label": "Governance",
+    "group": "Transformation, investment and advisory work",
+    "summary": "Help boards and CEOs focus on the decisions, investments and future leaders that sustain growth.",
+    "intro": "Management is seeking approval for a major technology investment. The board needs to weigh the financial case and consider who could carry the work forward if the executive sponsor left.",
+    "evidence": "My independent director work at EMAXIQ includes oversight of technology, AI, international growth and business risk. My board work at Marian Homes focuses on mission, financial decisions and leadership accountability.",
+    "source": "/governance",
+    "question": "Are you considering a board appointment or looking for advice on a specific executive decision?",
+    "milestones": [
+      {
+        "when": "By day 30",
+        "title": "Identify the decision and who can carry it through",
+        "detail": "I review the proposal with the CEO and CFO. We examine the customer need, the cost of waiting and the authority management needs. I ask who could take over if the executive sponsoring the investment left tomorrow."
+      },
+      {
+        "when": "By day 60",
+        "title": "Hear from the people responsible for delivery",
+        "detail": "Through the CEO, I ask the operational and technical leads to explain what happens if adoption takes twice as long or the vendor raises its price. Their answers help the board assess the investment and see how potential successors weigh competing risks."
+      },
+      {
+        "when": "By day 90",
+        "title": "Set conditions for the next investment",
+        "detail": "If the evidence supports a pilot, I recommend limiting funding to that stage. The board records the decision and what it expects at the next review. Management chooses who leads the pilot and how to prepare someone else to carry it forward."
+      },
+      {
+        "when": "At the annual review",
+        "title": "Review performance and succession together",
+        "detail": "We compare spending, adoption and risk with the original case. I ask the CEO what the assignment revealed about potential successors, who could step in now and what experience others still need. The board follows up on development plans as well as the next funding decision."
+      }
+    ],
+    "lead": "As a director, I ask whether management has the people, funding and authority to carry out the growth plan. As an adviser, I help the CEO clarify which decisions belong with the board and which managers can make directly. That gives leaders room to act and the board a clearer view of results, risk and succession.",
+    "leadershipTitle": "An example of Board and Advisory Leadership",
+    "leadership": "When management requests funding, I ask what the investment will change for customers and what we stand to lose by waiting. If I think the evidence supports a smaller commitment, I explain why before the vote. Once the board decides, I look to management to lead the work and report back on results.",
+    "people": "On a board, I ask the CEO how potential successors are gaining experience and where directors can see their judgment at work. When I mentor an executive directly, we prepare for a difficult decision together and come back to what the outcome taught us both."
+  }
+]

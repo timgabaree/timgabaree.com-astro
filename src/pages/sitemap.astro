@@ -1,10 +1,13 @@
 ---
+import engagements from '../data/engagements.json';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import sitemapXml from '../../public/sitemap.xml?raw';
 
 // Render at build time from the search-engine sitemap: no browser XSLT or JS.
 const labels: Record<string, string> = {
   '/': 'Home',
+  '/executive-engagements': 'Executive Engagements',
+  ...Object.fromEntries(engagements.map(r=>['/executive-engagements/'+r.slug,r.title])),
   '/technology-leadership': 'Technology Leadership',
   '/value-creation': 'Operating Results & Margins',
   '/governance': 'Board Governance',

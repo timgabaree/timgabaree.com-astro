@@ -33,7 +33,8 @@ for (const key of ['RESEND_API_KEY', 'CONTACT_FROM', 'CONTACT_TO', 'STAGING_PASS
   check(Object.hasOwn(config.vars, key), false, `${key} not embedded`);
 }
 
-const publicPages = ['index', 'about', 'contact', 'governance', 'privacy', 'sitemap', 'technology-leadership', 'value-creation'];
+const roles = JSON.parse(await readFile(join(root,'src/data/engagements.json'),'utf8'));
+const publicPages = ['executive-engagements', ...roles.map(r=>'executive-engagements/'+r.slug), 'index', 'about', 'contact', 'governance', 'privacy', 'sitemap', 'technology-leadership', 'value-creation'];
 const allPages = [...publicPages, 'thank-you', '404'];
 const internal = new Set();
 for (const page of allPages) {
@@ -68,6 +69,24 @@ for (const path of internal) {
   const candidates = path === '/' ? ['index.html'] : [relative, `${relative}.html`];
   const exists = await Promise.all(candidates.map(p => stat(join(output, p)).then(s => s.isFile()).catch(() => false)));
   assert.ok(exists.some(Boolean), `Missing linked page or asset: ${path}`); checks++;
+}
+for (const role of roles) {
+  const path='/executive-engagements/'+role.slug;
+  const page=await readFile(join(output,path+'.html'),'utf8');
+  check(page.includes('<h2 id="leadership-title">'+role.leadershipTitle+'</h2>'),true,path+' leadership heading');
+  for (const paragraph of [role.lead, role.leadership, role.people, role.intro]) {
+    check(page.includes('<p>'+paragraph+'</p>'),true,path+' leadership and example copy');
+  }
+  for (const step of role.milestones) {
+    check(page.includes('>'+step.when+'<'),true,path+' '+step.when);
+  }
+  const inquiry='/contact?topic=engagement-'+role.slug+'#contact-inquiry';
+  check(page.split('href="'+inquiry+'"').length-1,2,path+' inquiry links');
+  const image='https://timgabaree.com/media/engagements/'+role.slug+'-1200x720.webp';
+  check(page.includes('property="og:image" content="'+image+'"'),true,path+' social image');
+  const graph=JSON.parse(page.match(/<script[^>]*type="application\/ld\+json"[^>]*>(.*?)<\/script>/s)[1])['@graph'];
+  const crumbs=graph.find(node=>node['@type']==='BreadcrumbList');
+  check(crumbs.itemListElement.at(-1).item,'https://timgabaree.com'+path,path+' breadcrumb');
 }
 const robots = await readFile(join(output, 'robots.txt'), 'utf8');
 const home = await readFile(join(output, 'index.html'), 'utf8');

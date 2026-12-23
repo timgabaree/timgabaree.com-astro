@@ -36,6 +36,22 @@
     form.setAttribute('aria-describedby', 'contact-form-status contact-required-fields');
   }
 
+  const topic = form.querySelector('#topic');
+  const heading = document.getElementById('contact-conversation-title');
+  if (topic && heading) {
+    const original = heading.textContent;
+    const requested = new URLSearchParams(location.search).get('topic');
+    if (requested && Array.from(topic.options).some(o => !o.disabled && o.value === requested)) {
+      topic.value = requested;
+    }
+    function updateHeading() {
+      heading.textContent = topic.value.startsWith('engagement-') ? topic.selectedOptions[0].label : original;
+    }
+    updateHeading();
+    topic.addEventListener('change', updateHeading);
+    window.addEventListener('pageshow', updateHeading);
+  }
+
   const requestedStatus = new URLSearchParams(window.location.search).get('status');
 
   if (requestedStatus && Object.hasOwn(statusMessages, requestedStatus)) {

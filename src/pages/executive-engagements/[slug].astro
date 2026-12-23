@@ -1,0 +1,70 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import roles from '../../data/engagements.json';
+import '../../styles/engagements.css';
+
+export function getStaticPaths() {
+  return roles.map(role => ({ params: { slug:role.slug }, props: { role } }));
+}
+const {role:r}=Astro.props;
+const origin='https://timgabaree.com';
+const hub='/executive-engagements';
+const path=hub+'/'+r.slug;
+const permanent=r.group===roles[0].group;
+const image='/media/engagements/'+r.slug+'-1200x720.webp';
+const title=r.title+(permanent?' ('+r.label+')':'')+' | Tim Gabaree';
+const contact='/contact?topic=engagement-'+r.slug+'#contact-inquiry';
+const structuredData={'@context':'https://schema.org','@graph':[
+  {'@type':'WebPage',url:origin+path,name:title,description:r.summary,image:origin+image,
+    isPartOf:{'@id':origin+'/#website'},author:{'@id':origin+'/#person','@type':'Person',name:'Tim Gabaree'},
+    about:{'@type':'Thing',name:r.title},breadcrumb:{'@id':origin+path+'#breadcrumbs'}},
+  {'@type':'BreadcrumbList','@id':origin+path+'#breadcrumbs',
+   itemListElement:[['Home','/'],['Executive Engagements',hub],[r.title,path]].map(([name,item],i)=>
+      ({'@type':'ListItem',position:i+1,name,item:origin+item}))}
+]};
+---
+<BaseLayout page="engagements" {title} description={r.summary} canonicalPath={path} {image} imageAlt={'Architectural illustration for '+r.title} {structuredData} robots="index, follow, max-image-preview:large">
+<main id="main-content" class="eng">
+  <nav class="eng-back" aria-label="Breadcrumb"><a href={hub}>← Executive Engagements</a></nav>
+  <header class="eng-hero">
+    <div>
+      <p class="eng-kicker">{permanent?'Permanent role · '+r.label:r.group}</p>
+      <h1>{r.title}</h1>
+      <p>{r.lead}</p>
+      <a class="eng-cta" href={contact}>{permanent?'Discuss a '+r.label+' role':'Discuss this opportunity'} <span aria-hidden="true">→</span></a>
+    </div>
+    <img src={image} alt="" width="1200" height="720" fetchpriority="high"/>
+  </header>
+  <section class="eng-approach" aria-labelledby="leadership-title">
+    <h2 id="leadership-title">{r.leadershipTitle}</h2>
+    <p>{r.leadership}</p>
+  </section>
+  <section class="eng-approach" aria-labelledby="people-title">
+    <h2 id="people-title">{r.slug === 'board-advisory' ? 'Executive development and succession' : 'How I develop leaders'}</h2>
+    <p>{r.people}</p>
+  </section>
+  <section class="eng-plan" aria-labelledby="plan-title">
+    <h2 id="plan-title">What success looks like</h2>
+    <p class="eng-scenario"><strong>Example scenario</strong></p>
+    <p>{r.intro}</p>
+    <ol>
+      {r.milestones.map(step =>
+        <li>
+          <span>{step.when}</span>
+          <div><h3>{step.title}</h3><p>{step.detail}</p></div>
+        </li>
+      )}
+    </ol>
+  </section>
+  <aside class="eng-evidence">
+    <h2>Relevant experience</h2>
+    <p>{r.evidence}</p>
+    <a href={r.source}>Read more about my work →</a>
+  </aside>
+  <section class="eng-end"><h2>Let’s talk</h2><p>{r.question}</p>
+    <a class="eng-cta" href={contact}>Contact me <span aria-hidden="true">→</span></a>
+    {permanent?<p><a href="/contact#contact-resources-title">View my résumé and executive profile</a></p>:<p>Consulting and contract work can be arranged through <a href="https://rgesol.com/">RGE Solutions LLC</a>.</p>}
+  </section>
+  <a class="eng-back" href={hub}>View all executive engagements →</a>
+</main>
+</BaseLayout>

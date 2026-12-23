@@ -1,3 +1,4 @@
+import engagements from '../src/data/engagements.json' with { type: 'json' };
 import { randomToken } from './state.ts';
 import { persistMailIssue } from './monitoring.ts';
 
@@ -27,6 +28,7 @@ export const TOPICS: Record<string, string> = {
   'privacy-request': 'Privacy or Personal Data Request',
   'rge-solutions': 'RGE Solutions Inquiry',
   other: 'Other',
+  ...Object.fromEntries(engagements.map(role => ['engagement-' + role.slug, role.title])),
 };
 
 const MAX_BYTES = 51_200;

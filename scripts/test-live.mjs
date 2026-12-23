@@ -10,7 +10,8 @@ const check = (actual, expected, label) => { assert.equal(actual, expected, labe
 const request = (url, method = 'GET') => fetch(url, {
   method, redirect: 'manual', signal: AbortSignal.timeout(30_000),
 });
-const pages = ['', 'about', 'contact', 'governance', 'privacy', 'sitemap', 'technology-leadership', 'value-creation'];
+const roles = JSON.parse(await readFile(new URL('../src/data/engagements.json',import.meta.url),'utf8'));
+const pages = ['', 'executive-engagements', ...roles.map(r=>'executive-engagements/'+r.slug), 'about', 'contact', 'governance', 'privacy', 'sitemap', 'technology-leadership', 'value-creation'];
 for (const page of [...pages, 'thank-you']) {
   const response = await request(`${base}/${page}`);
   check(response.status, 200, `page ${page || 'home'}`);

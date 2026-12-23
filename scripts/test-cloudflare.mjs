@@ -27,7 +27,16 @@ try {
     await delay(250);
   }
   assert.ok(ready, `Local Worker did not start: ${output}`);
-  for (const page of ['/', '/about', '/contact', '/governance', '/privacy', '/sitemap', '/technology-leadership', '/thank-you', '/value-creation']) {
+  const roles = JSON.parse(await readFile(join(root,'src/data/engagements.json'),'utf8'));
+  const engagements = ['/executive-engagements', ...roles.map(r=>'/executive-engagements/'+r.slug)];
+  for(const path of engagements){
+    for(const suffix of ['/', '.html']){
+      const alias = await request(path+suffix+'?from=review');
+      check(alias.status,301,path+' redirect');
+      check(alias.headers.get('Location'),path+'?from=review',path+' destination');
+    }
+  }
+  for (const page of [...engagements, '/', '/about', '/contact', '/governance', '/privacy', '/sitemap', '/technology-leadership', '/thank-you', '/value-creation']) {
     const response = await request(page);
     check(response.status, 200, page);
     check(response.headers.get('X-Robots-Tag'), 'noindex, nofollow, noarchive', `${page} noindex`);

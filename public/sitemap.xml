@@ -152,4 +152,41 @@
     <lastmod>2026-10-27</lastmod>
   </url>
 
+  <url><loc>https://timgabaree.com/executive-engagements</loc></url>
+  <url>
+    <loc>https://timgabaree.com/executive-engagements/cio</loc>
+    <image:image><image:loc>https://timgabaree.com/media/engagements/cio-1200x720.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://timgabaree.com/executive-engagements/coo</loc>
+    <image:image><image:loc>https://timgabaree.com/media/engagements/coo-1200x720.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://timgabaree.com/executive-engagements/cto</loc>
+    <image:image><image:loc>https://timgabaree.com/media/engagements/cto-1200x720.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://timgabaree.com/executive-engagements/interim</loc>
+    <image:image><image:loc>https://timgabaree.com/media/engagements/interim-1200x720.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://timgabaree.com/executive-engagements/fractional</loc>
+    <image:image><image:loc>https://timgabaree.com/media/engagements/fractional-1200x720.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://timgabaree.com/executive-engagements/business-transformation</loc>
+    <image:image><image:loc>https://timgabaree.com/media/engagements/business-transformation-1200x720.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://timgabaree.com/executive-engagements/program-recovery</loc>
+    <image:image><image:loc>https://timgabaree.com/media/engagements/program-recovery-1200x720.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://timgabaree.com/executive-engagements/portfolio-operations</loc>
+    <image:image><image:loc>https://timgabaree.com/media/engagements/portfolio-operations-1200x720.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://timgabaree.com/executive-engagements/board-advisory</loc>
+    <image:image><image:loc>https://timgabaree.com/media/engagements/board-advisory-1200x720.webp</image:loc></image:image>
+  </url>
 </urlset>

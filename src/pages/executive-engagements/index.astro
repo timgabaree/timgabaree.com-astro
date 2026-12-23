@@ -1,0 +1,51 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import roles from '../../data/engagements.json';
+import '../../styles/engagements.css';
+const title='Executive Engagements | CIO, COO & CTO Roles | Tim Gabaree';
+const description='Explore permanent CIO, COO and CTO roles with Tim Gabaree, along with interim leadership, fractional assignments and board opportunities.';
+const path='/executive-engagements';
+const origin='https://timgabaree.com';
+const groups=[...new Set(roles.map(r=>r.group))];
+const structuredData={'@context':'https://schema.org','@type':'CollectionPage',name:title,description,url:origin+path,about:{'@id':origin+'/#person'},mainEntity:{'@type':'ItemList',itemListElement:roles.map((r,i)=>({'@type':'ListItem',position:i+1,name:r.title,url:origin+path+'/'+r.slug}))}};
+---
+<BaseLayout page="engagements" {title} {description} canonicalPath={path} {structuredData} robots="index, follow, max-image-preview:large">
+<main id="main-content" class="eng">
+  <header class="eng-hero eng-cover">
+    <div>
+      <p class="eng-kicker">Tim Gabaree</p>
+      <h1>Executive Engagements</h1>
+      <p>My priority is a permanent CIO, COO or CTO role where I can shape the business strategy, take responsibility for delivery and develop the people who will lead the company through its next stage of growth.</p>
+      <p>I also consider interim and fractional leadership, board service and selected advisory work.</p>
+      <a class="eng-cta" href="/contact?topic=executive-leadership#contact-inquiry">Discuss an executive role <span aria-hidden="true">→</span></a>
+    </div>
+    <img src="/media/profile-pic-tim-gabaree-900x1200.webp" alt="Tim Gabaree" width="900" height="1200" fetchpriority="high"/>
+  </header>
+  {groups.map((group,i)=><>
+  <section class="eng-section">
+    <h2>{group}</h2>
+    <div class:list={['eng-list',{'eng-roles':i===0}]}>
+      {roles.filter(r=>r.group===group).map(r=><a href={path+'/'+r.slug}>
+        <img src={'/media/engagements/'+r.slug+'-1200x720.webp'} alt="" width="1200" height="720" loading={i===0?'eager':'lazy'}/>
+        <div><h3>{r.title}</h3><p>{r.summary}</p></div>
+        <span class="eng-arrow" aria-hidden="true">↗</span>
+      </a>)}
+    </div>
+  </section>
+  {i===0 && <section class="eng-approach">
+    <h2>How I lead</h2>
+    <p>My responsibility is to help the CEO and the leadership team make the best decisions for the business. That includes asking difficult questions, challenging assumptions and speaking up when I see a risk, even when we’ve invested considerable time in developing a plan. I bring forward the evidence, explain the trade-offs and recommend a course of action. When the decision is mine, I make it and take responsibility for the outcome.</p>
+    <p>If a contract is losing money, I sit down with the project lead and go through the estimate, hours and invoices. We find out where the margin went and change how we price or staff the next job. The project lead runs the next bid review. After the first billing cycle, we look at what worked, what we missed and what another team could use.</p>
+    <h2>Developing the next generation of leaders</h2>
+    <p>Mentoring is part of how I run the business. I give people responsibility for decisions that matter, make sure they have the authority to act and stay close enough to coach them. I ask them to challenge my thinking, too. Some of the best opportunities to improve the business come from the people closest to the customer.</p>
+    <p>Succession planning starts with my own role. Who could step in tomorrow? Who could lead the business we’re building for the next five years? Those may be different people. We identify the experience each person needs, choose assignments that stretch their judgment and review their progress throughout the year.</p>
+    <p>I know we’re building something that lasts when the people I’ve mentored can improve on what we did together and teach someone else to do it again.</p>
+  </section>}
+  </>)}
+  <aside class="eng-end"><h2>Have a role in mind?</h2>
+    <p>Tell me who the role reports to, what needs to change and how you’ll judge success in the first year.</p>
+    <a class="eng-cta" href="/contact?topic=executive-leadership#contact-inquiry">Talk with me <span aria-hidden="true">→</span></a>
+    <p>For a defined consulting project, visit <a href="https://rgesol.com/">RGE Solutions LLC</a>.</p>
+  </aside>
+</main>
+</BaseLayout>

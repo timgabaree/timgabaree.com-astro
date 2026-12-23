@@ -35,6 +35,7 @@ const {
 } = Astro.props;
 
 const meta = pageMetadata[page as keyof typeof pageMetadata];
+const engagementImage = page === 'engagements' && image.startsWith('/media/engagements/');
 const isStaging = import.meta.env.PUBLIC_SITE_ENV !== 'production';
 const enableAnalytics = import.meta.env.PROD && !isStaging;
 const siteUrl = 'https://timgabaree.com';
@@ -67,14 +68,14 @@ const imageUrl = new URL(image, siteUrl).toString();
     <meta property="og:image:secure_url" content={imageUrl} />
     <meta property="og:image:type" content="image/webp" />
     <meta property="og:image:alt" content={imageAlt} />
-    <meta property="og:image:width" content={meta?.imageWidth?.toString()} />
-    <meta property="og:image:height" content={meta?.imageHeight?.toString()} />
+    <meta property="og:image:width" content={page === 'engagements' ? (engagementImage ? '1200' : '900') : meta?.imageWidth?.toString()} />
+    <meta property="og:image:height" content={page === 'engagements' ? (engagementImage ? '720' : '1200') : meta?.imageHeight?.toString()} />
     {ogType === 'profile' && <>
       <meta property="profile:first_name" content="Tim" />
       <meta property="profile:last_name" content="Gabaree" />
     </>}
 
-    <meta name="twitter:card" content={meta?.twitterCard ?? 'summary'} />
+    <meta name="twitter:card" content={engagementImage ? 'summary_large_image' : meta?.twitterCard ?? 'summary'} />
     <meta name="twitter:title" content={meta?.ogTitle ?? title} />
     <meta name="twitter:description" content={meta?.twitterDescription ?? description} />
     <meta name="twitter:image" content={imageUrl} />

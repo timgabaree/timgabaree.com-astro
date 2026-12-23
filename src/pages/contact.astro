@@ -1,4 +1,5 @@
 ---
+import engagements from '../data/engagements.json';
 import BaseLayout from '../layouts/BaseLayout.astro';
 
 const structuredData = {"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://timgabaree.com/#website","url":"https://timgabaree.com/","name":"Tim Gabaree","description":"Tim Gabaree brings go-to-market (GTM) strategy and execution together, leading operations and IT teams to deliver products, services, and business transformations.","inLanguage":"en-US"},{"@type":"ImageObject","@id":"https://timgabaree.com/#primaryimage","url":"https://timgabaree.com/media/profile-pic-tim-gabaree-900x1200.webp","contentUrl":"https://timgabaree.com/media/profile-pic-tim-gabaree-900x1200.webp","width":900,"height":1200,"encodingFormat":"image/webp","caption":"Tim Gabaree, CIO and executive leader in technology and operations","representativeOfPage":true},{"@type":"ContactPage","@id":"https://timgabaree.com/contact#webpage","url":"https://timgabaree.com/contact","name":"Connect with Tim Gabaree | CIO | Technology & Operations Executive","description":"Send Tim Gabaree a message, schedule a conversation, or find his executive profile, résumé, and board documents.","inLanguage":"en-US","datePublished":"2026-08-07T00:00:00-05:00","dateModified":"2026-12-11T00:00:00-06:00","isPartOf":{"@id":"https://timgabaree.com/#website"},"primaryImageOfPage":{"@id":"https://timgabaree.com/#primaryimage"},"about":{"@id":"https://timgabaree.com/#person"},"mainEntity":{"@id":"https://timgabaree.com/#person"}},{"@type":"Person","@id":"https://timgabaree.com/#person","name":"Tim Gabaree","givenName":"Tim","familyName":"Gabaree","url":"https://timgabaree.com/","image":{"@id":"https://timgabaree.com/#primaryimage"},"jobTitle":"CIO | Technology & Operations Executive","description":"Tim Gabaree brings go-to-market (GTM) strategy and execution together, leading operations and IT teams to deliver products, services, and business transformations.","email":"mailto:tim@timgabaree.com","telephone":"+1-571-762-3769","sameAs":["https://www.linkedin.com/in/timgabaree","https://github.com/timgabaree","https://timgabaree.blogspot.com","https://x.com/timgabaree","https://bsky.app/profile/timgabaree.bsky.social"],"spouse":{"@type":"Person","@id":"https://carriegabaree.com/#person","name":"Carrie Gabaree","url":"https://carriegabaree.com/","sameAs":["https://www.linkedin.com/in/carriegabaree"]},"affiliation":{"@type":"Organization","name":"RGE Solutions LLC","url":"https://rgesol.com/"},"memberOf":[{"@type":"Organization","name":"Private Directors Association"},{"@type":"Organization","name":"IEEE"},{"@type":"Organization","name":"ISC2"},{"@type":"Organization","name":"Project Management Institute"}],"alumniOf":[{"@type":"CollegeOrUniversity","name":"Purdue University Global"},{"@type":"CollegeOrUniversity","name":"University of Illinois Springfield"}],"hasCredential":[{"@type":"EducationalOccupationalCredential","name":"Master of Business Administration"},{"@type":"EducationalOccupationalCredential","name":"Certified Information Systems Security Professional"},{"@type":"EducationalOccupationalCredential","name":"Project Management Professional"},{"@type":"EducationalOccupationalCredential","name":"Wharton Corporate Governance Certificate"}],"knowsAbout":["AI Strategy and Enablement","Artificial Intelligence","Cybersecurity","Enterprise Technology","Infrastructure and Operations","Business Results from Technology","Go-to-Market Strategy and Execution","Enterprise Performance","Technology Strategy","Technology Investment","Technology Modernization","Enterprise Architecture","Cloud Computing","Vendor Rationalization","Post-Acquisition Integration","Program Recovery","Operating Model Improvement","Digital Transformation"],"knowsLanguage":["en"],"mainEntityOfPage":{"@id":"https://timgabaree.com/contact#webpage"},"contactPoint":{"@id":"https://timgabaree.com/contact#contactpoint"}},{"@type":"ContactPoint","@id":"https://timgabaree.com/contact#contactpoint","contactType":"professional inquiries","email":"tim@timgabaree.com","telephone":"+1-571-762-3769","url":"https://timgabaree.com/contact","availableLanguage":["en"]}]};
@@ -192,7 +193,7 @@ const structuredData = {"@context":"https://schema.org","@graph":[{"@type":"WebS
 <!-- Contact Form Section -->
 
   <section
-    class="contact-conversation-section"
+    id="contact-inquiry" class="contact-conversation-section"
     aria-labelledby="contact-conversation-title">
 
     <div class="contact-conversation-card">
@@ -351,6 +352,12 @@ const structuredData = {"@context":"https://schema.org","@graph":[{"@type":"WebS
                 Executive Leadership Opportunity              </option>
 
 
+              {[...new Set(engagements.map(role=>role.group))].map(group=>
+                <optgroup label={group}>
+                  {engagements.filter(role=>role.group===group).map(role=>
+                    <option value={'engagement-'+role.slug}>{role.title}</option>)}
+                </optgroup>
+              )}
               <option value="board-advisory">
                 Board or Advisory Opportunity              </option>
 
