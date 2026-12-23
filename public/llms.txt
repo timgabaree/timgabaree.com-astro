@@ -45,3 +45,10 @@ Permanent executive roles are the priority. These pages describe opportunities T
 
 - [HTML sitemap](https://timgabaree.com/sitemap): Public pages and indexed media.
 - [Privacy policy](https://timgabaree.com/privacy): Data collection, use, retention, protection, and visitor choices.
+
+## Direct sources for assistants
+
+- [Assistant guide and example sources](https://timgabaree.com/assistant-tools)
+- [Public catalog with individual source URLs](https://timgabaree.com/agent-catalog.json)
+
+Cite the individual pages relevant to the answer. Preserve the complete URLs and distinguish records with similar titles.

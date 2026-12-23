@@ -54,3 +54,10 @@ test('permanent roles remain first and offer three distinct 90-day plans',()=>{
   assert(roles.every(role=>role.first90Days.length===3));
   assert.notDeepEqual(roles[0].first90Days,roles[1].first90Days);
 });
+
+test('the example supplies direct sources and inquiry drafts retain their public page',async()=>{
+  const {default:guide}=await import('../src/data/agent-examples.json',{with:{type:'json'}});
+  const urls=new Set([...catalog.items,...(catalog.records||[]),...(catalog.engagements||[])].flatMap(row=>Object.values(row)));
+  for(const [label,url] of guide.sourceLinks)assert(label && urls.has(url),url);
+  for(const item of catalog.items)assert.equal(call('prepare_inquiry',{id:item.id}).url,item.url);
+});

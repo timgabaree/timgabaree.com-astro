@@ -36,7 +36,7 @@ export function toolsFor(catalog) {
   });
   add('prepare_inquiry','Return an editable opening note and a contact link. Never sends, saves or books anything.',{id},({id})=>{
     const item=find(id);
-    return {draft:'Hi Tim,\n\nI’d like to discuss '+item.name+'. '+'Could we discuss the mandate and priorities for the first 90 days?',question:item.question,contact:item.contact,requiresHumanReview:true};
+    return {draft:'Hi Tim,\n\nI’d like to discuss '+item.name+'. '+'Could we discuss the mandate and priorities for the first 90 days?',question:item.question,url:item.url,contact:item.contact,requiresHumanReview:true};
   });
   add('compare_roles','Compare two different leadership mandates using examples of the first 90 days. These are plans, not promises.',{first:id,second:id},({first,second})=>{
     if(first===second) throw Error('Choose two different roles.');

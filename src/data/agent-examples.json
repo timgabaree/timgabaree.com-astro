@@ -1,13 +1,13 @@
 {
   "heading": "How AI assistants can help hiring teams",
-  "teaser": "I built these tools so you can use a compatible assistant to compare leadership roles and explore my approach to the first 90 days. The examples draw on the work described on this site. You decide whether to get in touch.",
+  "teaser": "Explore how I would approach a leadership role. Try a scenario here, or take a question to the AI assistant you already use.",
   "kicker": "Executive leadership",
   "title": "Where does the business need leadership?",
   "intro": "Start with a permanent role. Each example shows how I would work with the team to turn priorities into repeatable results.",
   "label": "Or explore another mandate",
   "placeholder": "Program recovery",
   "result": "An example of the first 90 days",
-  "behind": "I built this example to show how an organization can make existing information useful to both people and AI assistants. A hiring team can also compare roles through MCP or WebMCP.",
+  "behind": "The role comparison uses published executive engagement pages through MCP and WebMCP.",
   "examples": [
     [
       "CIO · Strengthen technology operations",
@@ -23,5 +23,23 @@
     ]
   ],
   "theme": "tim",
-  "examplePrompt": "Compare Tim’s first 90 days as CIO and CTO. What would each role do to support growth and develop the next generation of leaders?"
+  "examplePrompt": "Using the CIO and CTO pages on timgabaree.com, please compare Tim Gabaree’s first 90 days in each role. How would he work alongside teams to support growth, improve day-to-day operations and develop future leaders? Link to both pages.",
+  "followUp": "Which decisions would Tim help the CEO make in the first 30 days?",
+  "benefits": [
+    "Compare the priorities of a CIO, COO and CTO.",
+    "Explore what success could look like at 30, 60 and 90 days.",
+    "Prepare interview questions about growth, mentoring and succession."
+  ],
+  "why": "When a hiring team asks how I would approach a role, I want them to be able to compare my answers side by side. I built this guide so they can start with a business challenge, see where the roles overlap and bring sharper questions to our conversation.",
+  "whyMore": "It also reflects how I approach new technology. Start with a decision people need to make, give them sources they can check and keep them in control of the next step.",
+  "sourceLinks": [
+    [
+      "CIO",
+      "https://timgabaree.com/executive-engagements/cio"
+    ],
+    [
+      "CTO",
+      "https://timgabaree.com/executive-engagements/cto"
+    ]
+  ]
 }
