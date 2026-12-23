@@ -6,6 +6,7 @@ import sitemapXml from '../../public/sitemap.xml?raw';
 // Render at build time from the search-engine sitemap: no browser XSLT or JS.
 const labels: Record<string, string> = {
   '/': 'Home',
+  '/assistant-tools': 'AI assistant tools',
   '/executive-engagements': 'Executive Engagements',
   ...Object.fromEntries(engagements.map(r=>['/executive-engagements/'+r.slug,r.title])),
   '/technology-leadership': 'Technology Leadership',

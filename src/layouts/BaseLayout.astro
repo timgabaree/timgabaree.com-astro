@@ -109,7 +109,8 @@ const imageUrl = new URL(image, siteUrl).toString();
     )}
 
     <script is:inline src="/js/analytics.js" defer></script>
-  </head>
+  <link rel="api-catalog" href="/.well-known/api-catalog" type="application/linkset+json" />
+    <script is:inline type="module" src="/js/webmcp.js"></script></head>
   <body class={meta?.bodyClass || undefined}>
     <a class="skip-link" href="#main-content">Skip to main content</a>
     <Navigation page={page} />

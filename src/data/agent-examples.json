@@ -1,0 +1,27 @@
+{
+  "heading": "How AI assistants can help hiring teams",
+  "teaser": "I built these tools so you can use a compatible assistant to compare leadership roles and explore my approach to the first 90 days. The examples draw on the work described on this site. You decide whether to get in touch.",
+  "kicker": "Executive leadership",
+  "title": "Where does the business need leadership?",
+  "intro": "Start with a permanent role. Each example shows how I would work with the team to turn priorities into repeatable results.",
+  "label": "Or explore another mandate",
+  "placeholder": "Program recovery",
+  "result": "An example of the first 90 days",
+  "behind": "I built this example to show how an organization can make existing information useful to both people and AI assistants. A hiring team can also compare roles through MCP or WebMCP.",
+  "examples": [
+    [
+      "CIO · Strengthen technology operations",
+      "cio"
+    ],
+    [
+      "COO · Streamline operations",
+      "coo"
+    ],
+    [
+      "CTO · Grow through better products",
+      "cto"
+    ]
+  ],
+  "theme": "tim",
+  "examplePrompt": "Compare Tim’s first 90 days as CIO and CTO. What would each role do to support growth and develop the next generation of leaders?"
+}

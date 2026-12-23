@@ -1,3 +1,5 @@
+import {checkDiscovery} from './check-agents.mjs';
+const discoveryPaths=await checkDiscovery();
 import assert from 'node:assert/strict';
 import { readFile, readdir, stat } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
@@ -34,7 +36,7 @@ for (const key of ['RESEND_API_KEY', 'CONTACT_FROM', 'CONTACT_TO', 'STAGING_PASS
 }
 
 const roles = JSON.parse(await readFile(join(root,'src/data/engagements.json'),'utf8'));
-const publicPages = ['executive-engagements', ...roles.map(r=>'executive-engagements/'+r.slug), 'index', 'about', 'contact', 'governance', 'privacy', 'sitemap', 'technology-leadership', 'value-creation'];
+const publicPages = ['assistant-tools', 'executive-engagements', ...roles.map(r=>'executive-engagements/'+r.slug), 'index', 'about', 'contact', 'governance', 'privacy', 'sitemap', 'technology-leadership', 'value-creation'];
 const allPages = [...publicPages, 'thank-you', '404'];
 const internal = new Set();
 for (const page of allPages) {
@@ -65,6 +67,7 @@ for (const page of allPages) {
   }
 }
 for (const path of internal) {
+  if(discoveryPaths.has(path)){checks++;continue;}
   const relative = decodeURIComponent(path.slice(1));
   const candidates = path === '/' ? ['index.html'] : [relative, `${relative}.html`];
   const exists = await Promise.all(candidates.map(p => stat(join(output, p)).then(s => s.isFile()).catch(() => false)));

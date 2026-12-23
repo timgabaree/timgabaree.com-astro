@@ -1,0 +1,10 @@
+---
+import Layout from '../layouts/BaseLayout.astro';
+import AgentExample from '../components/AgentExample.astro';
+const title="AI assistant tools | Tim Gabaree";
+const description="I built this tool so hiring teams can explore how I approach a leadership mandate. Try an example here or ask a compatible assistant to compare roles.";
+const schema={"@context":"https://schema.org","@type":"WebPage",name:title,description,url:"https://timgabaree.com/assistant-tools"};
+---
+<Layout page="assistant-tools" {title} {description} canonicalPath="/assistant-tools" structuredData={schema} robots="index, follow">
+<main id="main-content"><AgentExample /></main>
+</Layout>
