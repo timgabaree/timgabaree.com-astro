@@ -1,4 +1,9 @@
 {
+  "uptimeRobot": {
+    "home": "<title>Tim Gabaree | CIO | Technology &amp; Operations Executive</title>",
+    "contact": "name=\"csrf_token\"",
+    "pdf": "/armypubs/cmhPub_70-128.pdf"
+  },
   "domain": "timgabaree.com",
   "branch": "master",
   "worker": "timgabaree-com-astro-production",
