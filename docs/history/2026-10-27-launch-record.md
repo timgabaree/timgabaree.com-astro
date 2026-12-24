@@ -1,5 +1,7 @@
 # Archived launch and hardening record — October 27, 2026
 
+> December 23, 2026. Historical record. The dates, tests and configuration below describe the original launch. [Design notes](../SITE.md) · [Page guide](../PAGES.md)
+
 Account, deployment, and email-event identifiers, origin addresses, and machine-specific paths are shown as placeholders where applicable. Use your own configuration and backup records for actual values; placeholders are not deployable values.
 
 Historical website snapshot, with detailed monitoring records omitted from these

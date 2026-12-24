@@ -1,8 +1,14 @@
-# Tim Gabaree — Astro
+# Tim Gabaree
 
-Professional website covering technology leadership, business results, governance, experience, and contact information.
+What would a new CIO do about late shipments? The answer starts with a delayed order. Trace it from order entry to the warehouse, put a cost on the delay, and give the team a way to spot the next one. The [CIO example](https://timgabaree.com/executive-engagements/cio) makes a leadership approach concrete before a hiring team schedules a call.
 
-Live site: [timgabaree.com](https://timgabaree.com/).
+The site helps hiring teams assess Tim for permanent CIO, COO and CTO roles. Six additional mandates cover interim leadership, fractional work, transformation, recovery, portfolio operations and board advice. Permanent roles lead the directory so the consulting options do not obscure the executive search.
+
+[Visit the website](https://timgabaree.com/) · [Browse all 19 public pages](docs/PAGES.md) · [Read the engineering notes](docs/SITE.md) · [Release checklist](WEBSITE-WORKFLOW/00-START-HERE.md)
+
+## What we verified
+
+On December 23, 2026, we checked every canonical page against the live XML sitemap. All 19 returned the expected HTML and canonical URL. We also checked the plain-text and JSON versions and exercised all 5 read-only assistant tools. The [assistant guide](https://timgabaree.com/assistant-tools) lets visitors try a question without installing a connector.
 
 ## How it is built
 

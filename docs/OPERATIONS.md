@@ -1,8 +1,10 @@
 # Astro operations guide
 
+> December 23, 2026. The current route inventory includes nine executive mandates. Review the role topic, milestone copy, contact routing and crawler rules with each release. [Design notes](SITE.md) · [Page guide](PAGES.md)
+
 Account, deployment, and email-event identifiers, origin addresses, and machine-specific paths are shown as placeholders where applicable. Use your own configuration and backup records for actual values; placeholders are not deployable values.
 
-Documentation scope updated October 30, 2026; based on repository configuration
+Release procedures reviewed December 23, 2026 using repository configuration
 and recorded launch evidence. See the [README](../README.md) for project architecture,
 development, and deployment. Historical website versions and test results remain in the
 [archived launch record](history/2026-10-27-launch-record.md).

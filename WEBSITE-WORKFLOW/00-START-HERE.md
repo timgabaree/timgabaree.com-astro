@@ -74,3 +74,9 @@ Step 02 reconciles the production sitemap with canonical HTML pages. Give new pa
 After a recorded publication and live verification, step 07 checks the live XML, runs IndexNow and submits the sitemap separately to Google Search Console and Bing Webmaster Tools. It skips repeat acceptances for the same release. Optional process-only inputs are GSC_ACCESS_TOKEN with webmasters scope, GSC_PROPERTY for an HTTPS prefix instead of the default domain property, and BING_WEBMASTER_API_KEY. Never put credentials in files, commit them or send them in chat.
 
 When either API is unavailable or pending, use the existing signed-in Chrome profile. Select the exact domain in Google Search Console and Bing Webmaster Tools. Open Sitemaps and submit or resubmit https://timgabaree.com/sitemap.xml for pending providers. Record site, version, date, status and any errors in the release notes. Check the last read date and coverage in the weekly review. Distinguish submission, processing and indexing. Do not claim completion while a console is pending.
+
+## Maintaining the page guide
+
+Review [design and operations](../docs/SITE.md) and [the 19-page inventory](../docs/PAGES.md) when changing the site. For each added URL record its visitor purpose, editing location and expected next action. Update the canonical and both sitemaps. Compare the live XML with the release build and inspect the changed HTML in a browser. Refresh dated counts after verification. A documentation-only commit can follow a published revision without changing the running site.
+
+Check the complete production `robots.txt` after Cloudflare adds its rules. Verify Google-Extended separately from Googlebot and keep any endpoint restrictions. If the rules change, request a robots recrawl in Search Console. Record the last actual fetch separately from the request. Review training permission when Google supports independent controls.
