@@ -1,3 +1,8 @@
+# Google combines matching groups and favors Allow for equal paths.
+# Keep endpoint exclusions explicit because wildcard groups do not carry over.
+User-agent: Google-Extended
+Allow: /
+
 User-agent: OAI-SearchBot
 Allow: /
 
