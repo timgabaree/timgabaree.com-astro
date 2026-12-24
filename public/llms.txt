@@ -52,3 +52,6 @@ Permanent executive roles are the priority. These pages describe opportunities T
 - [Public catalog with individual source URLs](https://timgabaree.com/agent-catalog.json)
 
 Cite the individual pages relevant to the answer. Preserve the complete URLs and distinguish records with similar titles.
+
+- [Plain-text directory with source summaries and direct links](https://timgabaree.com/llms-full.txt)
+- [All public pages](https://timgabaree.com/sitemap)

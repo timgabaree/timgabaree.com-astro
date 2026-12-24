@@ -39,7 +39,14 @@ const pages = Array.from(sitemapXml.matchAll(/<url>([\s\S]*?)<\/url>/g), ([, ent
   return { href: url.pathname, label: labels[url.pathname], images };
 });
 const imageCount = pages.reduce((count, page) => count + page.images.length, 0);
+const origin="https://timgabaree.com";
+const entries=pages.map(({href,label})=>({name:label,url:origin+href}));
+const directory={'@context':'https://schema.org','@type':'ItemList',name:'Public pages',url:origin+'/sitemap',numberOfItems:entries.length,
+  itemListElement:entries.map(({name,url},i)=>({'@type':'ListItem',position:i+1,name,url}))};
 ---
+<style>
+  .public-url{display:block;font:normal .875rem/1.5 system-ui,sans-serif;overflow-wrap:anywhere;margin:.15rem 0 .8rem;max-width:100%;user-select:all}
+</style>
 
 <BaseLayout page="sitemap" title="Sitemap | Tim Gabaree"
   description="Explore the public pages and indexed images on Tim Gabaree’s website."
@@ -48,11 +55,13 @@ const imageCount = pages.reduce((count, page) => count + page.images.length, 0);
     <section class="sitemap-card" aria-labelledby="sitemap-title">
       <p class="eyebrow">EXPLORE THE WEBSITE</p>
       <h1 id="sitemap-title">Sitemap</h1>
+<script type="application/ld+json" set:html={JSON.stringify(directory).replace(/</g,'\\u003c')} />
+<p><a href="/llms-full.txt">Plain-text source directory</a> with summaries and direct links.</p>
       <p>Find information about my work, leadership experience, and ways to connect.</p>
       <p><a href="#sitemap-media">Browse pictures and media ({imageCount} page-image entries)</a></p>
       <nav aria-label="All website pages">
         <ul>
-          {pages.map(({ href, label }) => <li><a href={href}>{label}<span aria-hidden="true"> →</span></a></li>)}
+          {pages.map(({ href, label }) => <li><a href={href}>{label}<span aria-hidden="true"> →</span></a><small class="public-url">{origin+href}</small></li>)}
         </ul>
       </nav>
       <section id="sitemap-media" aria-labelledby="sitemap-media-title">

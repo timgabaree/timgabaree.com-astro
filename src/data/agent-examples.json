@@ -23,7 +23,7 @@
     ]
   ],
   "theme": "tim",
-  "examplePrompt": "Using the CIO and CTO pages on timgabaree.com, please compare Tim Gabaree’s first 90 days in each role. How would he work alongside teams to support growth, improve day-to-day operations and develop future leaders? Link to both pages.",
+  "examplePrompt": "How would Tim Gabaree approach his first 90 days as CIO versus CTO? How would he work with teams to grow the business, improve operations and develop future leaders? Start at https://timgabaree.com/ and link to both role pages.",
   "followUp": "Which decisions would Tim help the CEO make in the first 30 days?",
   "benefits": [
     "Compare the priorities of a CIO, COO and CTO.",
