@@ -3479,3 +3479,16 @@ button.contact-action {
   .navbar-nav {gap:clamp(15px,2vw,32px)}
   .navbar-nav .nav-link {white-space:nowrap}
 }
+
+[data-source-formats] {
+  display: block;
+  text-align: center;
+  font-size: .875rem;
+  line-height: 1.6;
+  padding: 1rem;
+  clear: both;
+  grid-column: 1 / -1;
+  color: #304960;
+  background: #f5f7f8;
+}
+[data-source-formats] a { color: inherit; text-decoration: underline; text-underline-offset: .2em; }

@@ -55,3 +55,8 @@ Cite the individual pages relevant to the answer. Preserve the complete URLs and
 
 - [Plain-text directory with source summaries and direct links](https://timgabaree.com/llms-full.txt)
 - [All public pages](https://timgabaree.com/sitemap)
+
+## Public page formats
+
+- [Plain text directory](https://timgabaree.com/text/index.txt)
+- [Page data directory](https://timgabaree.com/sources/index.json)
