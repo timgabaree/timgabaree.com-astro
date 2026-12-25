@@ -11,6 +11,10 @@
     [
       "run",
       "prepare:production"
+    ],
+    [
+      "run",
+      "check:robots"
     ]
   ],
   "liveChecks": [
@@ -18,6 +22,10 @@
       "npm",
       "run",
       "test:live"
+    ],
+    [
+      "scripts/check-robots.mjs",
+      "--live"
     ]
   ],
   "livePages": [

@@ -37,7 +37,9 @@ On December 23, 2026, two MCP clients exercised every listed tool and read the p
 
 ### Google discovery and permission
 
-The site permits Google-Extended on public pages. Cloudflare prepends a managed disallow group, and [the site policy](../public/robots.txt) adds an equal-path allow. [Google combines matching groups and favors the less restrictive rule on ties](https://developers.google.com/crawling/docs/robots-txt/robots-txt-spec). Check the complete live response, including more specific exclusions. A global wildcard group does not automatically carry into a named group.
+[The site policy](../public/robots.txt) allows Google-Extended on public pages. Cloudflare Bot Preference Sync must remain off for this zone because it added a second group denying the same paths. The site now maintains the other named crawler restrictions and general content signals. Check the list as providers change. Keep enforcement rules separate. A crawler permission cannot guarantee retrieval or indexing. Revisit the exception if Google separates training from grounding.
+
+Astro 7.5.3 fixes the dynamic tag and Node image endpoint advisories. SVGO uses scoped overrides for css-select and css-what to avoid vulnerable transitive versions. Revisit these when SVGO updates its supported ranges. Run npm audit, the SVG test and the production checks after any dependency change.
 
 This decision accepts the [current link between training and non-Search grounding](https://developers.google.com/crawling/docs/google-extended). Reassess when independent training controls are supported. Keep other providers’ rules intact. Google accepted a robots recrawl request. Immediate Gemini tests still missed the requested pages, including when given the homepage. The request does not establish that Google has refreshed its stored policy.
 

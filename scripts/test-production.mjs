@@ -101,7 +101,7 @@ for (const file of ['architecture-1920', 'portrait-360', 'portrait-600', 'portra
 assert.match(home, /href="\/media\/optimized\/architecture-1920.avif" type="image\/avif"/); checks++;
 assert.ok((await stat(join(output, 'css/style.css'))).size < (await stat(join(root, 'public/css/style.css'))).size,
   'published stylesheet minified without changing readable source'); checks++;
-assert.doesNotMatch(robots, /Disallow:\s*\//); checks++;
+assert.match(robots, /User-agent: \*\s+Allow: \//); checks++;
 assert.match(robots, /Sitemap: https:\/\/timgabaree\.com\/sitemap.xml/); checks++;
 const sitemap = await readFile(join(output, 'sitemap.xml'), 'utf8');
 for (const page of publicPages) {
